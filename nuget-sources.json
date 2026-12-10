@@ -1,10 +1,10 @@
 [
     {
         "type": "file",
-        "url": "https://github.com/hjc4869/Avalonia/releases/download/12.1.7-custom.35/Avalonia-NuGet-12.1.7-custom.35.zip",
-        "sha256": "be9fa6c2bd5cab5de34dd7fbfee37aac508cf8a55d713611e684606e73ba5e78",
+        "url": "https://github.com/hjc4869/Avalonia/releases/download/12.2.2-custom.40/Avalonia-NuGet-12.2.2-custom.40.zip",
+        "sha256": "834f94409ecaf8db78069b6180e7e9ed0c5cf90a19c07d2959960d556d053f76",
         "dest": "artifacts/github-nuget/downloads",
-        "dest-filename": "Avalonia-NuGet-12.1.7-custom.35.zip",
+        "dest-filename": "Avalonia-NuGet-12.2.2-custom.40.zip",
         "only-arches": [
             "x86_64",
             "aarch64"
@@ -12,10 +12,10 @@
     },
     {
         "type": "file",
-        "url": "https://github.com/hjc4869/LightPlayer-Packages/releases/download/avalonia-static-v12.1.4/LightStudio.AvaloniaStatic.12.1.4.nupkg",
-        "sha256": "3e46882ec65d504daa78ad8cdcbb80159774cbd32891c55ed1dd0007f753626e",
+        "url": "https://github.com/hjc4869/LightPlayer-Packages/releases/download/avalonia-static-v12.2.1/LightStudio.AvaloniaStatic.12.2.1.nupkg",
+        "sha256": "379d2c8c37f8fcc2d5cb2810949e2621732b6790aa39f99a623f02a7668ab948",
         "dest": "artifacts/github-nuget/downloads",
-        "dest-filename": "LightStudio.AvaloniaStatic.12.1.4.nupkg",
+        "dest-filename": "LightStudio.AvaloniaStatic.12.2.1.nupkg",
         "only-arches": [
             "x86_64",
             "aarch64"
@@ -23,10 +23,10 @@
     },
     {
         "type": "file",
-        "url": "https://github.com/hjc4869/LightPlayer-Packages/releases/download/ffmpeg-v9.0.2.2/LightStudio.Ffmpeg.9.0.2.2.nupkg",
-        "sha256": "d01aa095cf6647ca97d0a179407d4b85ff940f9caec925d898b798c9e5432c72",
+        "url": "https://github.com/hjc4869/LightPlayer-Packages/releases/download/ffmpeg-v9.1.0.1/LightStudio.Ffmpeg.9.1.0.1.nupkg",
+        "sha256": "0122aa51e943031f05b21796808b2a22c81ef04192a7fda1f81561542964f3e2",
         "dest": "artifacts/github-nuget/downloads",
-        "dest-filename": "LightStudio.Ffmpeg.9.0.2.2.nupkg",
+        "dest-filename": "LightStudio.Ffmpeg.9.1.0.1.nupkg",
         "only-arches": [
             "x86_64",
             "aarch64"
@@ -56,6 +56,17 @@
     },
     {
         "type": "file",
+        "url": "https://github.com/hjc4869/LightPlayer-Packages/releases/download/native-bindings-v1.0.0/LightStudio.NativeBindings.1.0.0.nupkg",
+        "sha256": "3e90daab38ca9c87681a47565d1cedc4a1ed1cd8def84c5baaa4cead3a2448f4",
+        "dest": "artifacts/github-nuget/downloads",
+        "dest-filename": "LightStudio.NativeBindings.1.0.0.nupkg",
+        "only-arches": [
+            "x86_64",
+            "aarch64"
+        ]
+    },
+    {
+        "type": "file",
         "url": "https://github.com/hjc4869/LightPlayer-Packages/releases/download/onnx-v1.30.0.1/LightStudio.Onnx.1.30.0.1.nupkg",
         "sha256": "5a9c90ed313e1d97bc63172fe5c91d8c3cac53d549c749758a618fb89e5ac2e5",
         "dest": "artifacts/github-nuget/downloads",
@@ -67,10 +78,10 @@
     },
     {
         "type": "file",
-        "url": "https://github.com/hjc4869/LightPlayer-Packages/releases/download/photos-v1.0.0/LightStudio.Photos.1.0.0.nupkg",
-        "sha256": "3136ce572ed7f48c231e5a3b2a23993db6d340bd336d29ddcaa5c1974b6f489a",
+        "url": "https://github.com/hjc4869/LightPlayer-Packages/releases/download/photos-v1.0.1/LightStudio.Photos.1.0.1.nupkg",
+        "sha256": "3d33a51a5eb1b555d9203677110f78545634778a1019dc0923f00630638fb4b9",
         "dest": "artifacts/github-nuget/downloads",
-        "dest-filename": "LightStudio.Photos.1.0.0.nupkg",
+        "dest-filename": "LightStudio.Photos.1.0.1.nupkg",
         "only-arches": [
             "x86_64",
             "aarch64"
@@ -111,10 +122,10 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/avalonia/12.1.6/avalonia.12.1.6.nupkg",
-        "sha512": "1feebe60a597ea97da0ec98f98cf047b56452718c694650f9226b5430ff5d491ad35c0321925f6d59c11e7172725ef1996e37eaaec445fcd69a2d68ffe26d875",
+        "url": "https://api.nuget.org/v3-flatcontainer/avalonia/12.2.1/avalonia.12.2.1.nupkg",
+        "sha512": "d36e7d5523c337495b409bb0c557cc9f6c376e702d4758ef724cfebb44d5e69bfe79979b1924a09c23599045d7d9709a9fd39a439bea653d03c7ecb5a230d0cc",
         "dest": "nuget-sources",
-        "dest-filename": "avalonia.12.1.6.nupkg",
+        "dest-filename": "avalonia.12.2.1.nupkg",
         "only-arches": [
             "x86_64",
             "aarch64"
@@ -133,10 +144,10 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.buildservices/11.3.2/avalonia.buildservices.11.3.2.nupkg",
-        "sha512": "233f868e74ab91e56818004ad0aa7d0bb6e978044ddcf0061e373ada06a1846b17a82e94c777ab907ba484c1873d2212b47d3539d2694e89a415f1af047c3045",
+        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.buildservices/12.0.0/avalonia.buildservices.12.0.0.nupkg",
+        "sha512": "4e509cf39b24557e226e181f5823bdecc9a48b927c16c4ae96e670a2f84a79d08a32dbc4e216aa2a2ecd0124e85466b8b5f540a81371356ca6c06dc56d403a50",
         "dest": "nuget-sources",
-        "dest-filename": "avalonia.buildservices.11.3.2.nupkg",
+        "dest-filename": "avalonia.buildservices.12.0.0.nupkg",
         "only-arches": [
             "x86_64",
             "aarch64"
@@ -144,10 +155,10 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.desktop/12.1.6/avalonia.desktop.12.1.6.nupkg",
-        "sha512": "9edeca28814d91b970cd0d065331422b9787ded513d2ef19c8f419e43162e52496f7d064f85cf86fe0bab7e9a2f145b82de1828350d3d10fd0d3b323a7c320b6",
+        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.desktop/12.2.1/avalonia.desktop.12.2.1.nupkg",
+        "sha512": "a5839fc07b1a73f38aec1ea336a40e04ec4ae8bb6059e711a3ef4c9c0f6b2d95f84da3a15d999bf2792d967bd3783b3d518c8a4fd9916cff53cc1e50d42ff7ad",
         "dest": "nuget-sources",
-        "dest-filename": "avalonia.desktop.12.1.6.nupkg",
+        "dest-filename": "avalonia.desktop.12.2.1.nupkg",
         "only-arches": [
             "x86_64",
             "aarch64"
@@ -155,10 +166,10 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.fonts.inter/12.1.6/avalonia.fonts.inter.12.1.6.nupkg",
-        "sha512": "fcce667acd6ff1972d0805db9af6255f1006f7051e45e819f279199ab9919ca0423d55d46c172f73cbd1934655a665d03a224d33b7e82cb4d781ebbd4712a137",
+        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.fonts.inter/12.2.1/avalonia.fonts.inter.12.2.1.nupkg",
+        "sha512": "5da603726aef62f7336170d9c5991d4ca0a8d1dddd04f612bb01acf24e1046a772b2515a3908b5df33e321bce83198be9e1f573f131106d47351237c00db6d6c",
         "dest": "nuget-sources",
-        "dest-filename": "avalonia.fonts.inter.12.1.6.nupkg",
+        "dest-filename": "avalonia.fonts.inter.12.2.1.nupkg",
         "only-arches": [
             "x86_64",
             "aarch64"
@@ -166,10 +177,10 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.freedesktop.atspi/12.1.6/avalonia.freedesktop.atspi.12.1.6.nupkg",
-        "sha512": "d21ec9b821ec75f97b1053dca0c8b060c108e2891532fcba7878fbcfbe8ad422e668184084a03ead0568d2b1e6dcf0c8acb8d9f1b4fc7a0cbe4e0a9dbfe346f0",
+        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.freedesktop.atspi/12.2.1/avalonia.freedesktop.atspi.12.2.1.nupkg",
+        "sha512": "95630a826e960af0601a732927cc7bc8086123d085caad91c9d674cb0fc0f56c25ee7b4ec4226de7fdb99d316bad216d6ffacbc213a10e5b314dae6b0ee30ca8",
         "dest": "nuget-sources",
-        "dest-filename": "avalonia.freedesktop.atspi.12.1.6.nupkg",
+        "dest-filename": "avalonia.freedesktop.atspi.12.2.1.nupkg",
         "only-arches": [
             "x86_64",
             "aarch64"
@@ -177,10 +188,10 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.native/12.1.6/avalonia.native.12.1.6.nupkg",
-        "sha512": "6f8a24d9499bbb5a0c9e77ca85f26c05ea100bbd2ae358782f7758c2a36bbfabdbceec443c6559dd1f75599690516af51b98d5a67a9d1233ff9e109beefae5cd",
+        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.native/12.2.1/avalonia.native.12.2.1.nupkg",
+        "sha512": "00ac7ee9c77769a482c1bba9e9126bbd7ff030847ea222d6334161fa159ac96d4006aa1a2467615a220e4c5d2d2004283022cc05e292d26e8538d121a3355d0a",
         "dest": "nuget-sources",
-        "dest-filename": "avalonia.native.12.1.6.nupkg",
+        "dest-filename": "avalonia.native.12.2.1.nupkg",
         "only-arches": [
             "x86_64",
             "aarch64"
@@ -188,10 +199,10 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.remote.protocol/12.1.6/avalonia.remote.protocol.12.1.6.nupkg",
-        "sha512": "beb52b9cd33788140adb53d86f2409cab7d390609f87cc5ba6a8e5c882e9d3d730a53e393f8a5180f60f37982d9acf18ff008d4443e0ecd43cd5fb4204c2f026",
+        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.remote.protocol/12.2.1/avalonia.remote.protocol.12.2.1.nupkg",
+        "sha512": "0a8d53892e1403a6bc3dc489922a3d54e6157f4ab6d2a8ca9c2904fef5a131ca25af7a216826f6b0191c08c76a142daacfdf4b3f0e726ec6e881f734632ebf4f",
         "dest": "nuget-sources",
-        "dest-filename": "avalonia.remote.protocol.12.1.6.nupkg",
+        "dest-filename": "avalonia.remote.protocol.12.2.1.nupkg",
         "only-arches": [
             "x86_64",
             "aarch64"
@@ -199,10 +210,10 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.skia/12.1.6/avalonia.skia.12.1.6.nupkg",
-        "sha512": "f753576b91b4c3658dbd88acb495f657e6ce59fefc96dd03c5fa80ee3d9b37ab598d816a9ba5df58418540c7d545aa619fd4403bbb081206ae678af3e9f188b1",
+        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.skia/12.2.1/avalonia.skia.12.2.1.nupkg",
+        "sha512": "1c176ba917076c9f8c25687919666107fe0de2f0a4d00b5b45982196dc45c12fa3687739c428292de60a96fd7795bef570c38ce7ca8ec74dd982aec1c6783664",
         "dest": "nuget-sources",
-        "dest-filename": "avalonia.skia.12.1.6.nupkg",
+        "dest-filename": "avalonia.skia.12.2.1.nupkg",
         "only-arches": [
             "x86_64",
             "aarch64"
@@ -210,10 +221,10 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.themes.fluent/12.1.6/avalonia.themes.fluent.12.1.6.nupkg",
-        "sha512": "441013feab594455a32f2c63c60a69550f38c09c6aa95582729f4f527c0534e7f689c454a7d579655d1f6c422a3779c2205e391f6b59e97fd5e8f3214d7d6d92",
+        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.themes.fluent/12.2.1/avalonia.themes.fluent.12.2.1.nupkg",
+        "sha512": "d2d55b4f1a58db4566e882d0cb25ce40e5b2661f2df107630be48843b9cd5fec6b1b74b8522b9008833e9bd6c897451a37adfe74debf1279515dae3b72180791",
         "dest": "nuget-sources",
-        "dest-filename": "avalonia.themes.fluent.12.1.6.nupkg",
+        "dest-filename": "avalonia.themes.fluent.12.2.1.nupkg",
         "only-arches": [
             "x86_64",
             "aarch64"
@@ -221,10 +232,10 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.x11/12.1.6/avalonia.x11.12.1.6.nupkg",
-        "sha512": "fd956bb24f098fc11b498f5c7dcb0e5bab731ca30f19435223eea3a9a0fb86eb52db778fcb3a36720099004f8a9e7aada48b24a80269260fd6927b5151a8c3bb",
+        "url": "https://api.nuget.org/v3-flatcontainer/avalonia.x11/12.2.1/avalonia.x11.12.2.1.nupkg",
+        "sha512": "36611e215a26b59c353f446a56999cee4c4a0037bbab81acd3bdef8e236d5543c0856762ecbf1e3ba8ec62d5d231475c9506e4617e9e1664be94cdc2edfd16f8",
         "dest": "nuget-sources",
-        "dest-filename": "avalonia.x11.12.1.6.nupkg",
+        "dest-filename": "avalonia.x11.12.2.1.nupkg",
         "only-arches": [
             "x86_64",
             "aarch64"
@@ -254,10 +265,10 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/harfbuzzsharp/14.2.1.301/harfbuzzsharp.14.2.1.301.nupkg",
-        "sha512": "92c75639887ca22ddcfc6f976781831bac12a8074f7a1a48bd294e0a288c15dca957f93481d22312020889815f077a0b6786cc71527e1dedd9b1f10afb6394e3",
+        "url": "https://api.nuget.org/v3-flatcontainer/harfbuzzsharp/15.0.0.100/harfbuzzsharp.15.0.0.100.nupkg",
+        "sha512": "45448b1bdd02c96ec557f4a053d6d01526b0fb5a67af6c71944f77d51ee658b9a67e14d05963717a1b4683d970ed4589aea46b4bd8612a81d1ec1e18ad8bb517",
         "dest": "nuget-sources",
-        "dest-filename": "harfbuzzsharp.14.2.1.301.nupkg",
+        "dest-filename": "harfbuzzsharp.15.0.0.100.nupkg",
         "only-arches": [
             "x86_64",
             "aarch64"
@@ -276,10 +287,10 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/harfbuzzsharp.nativeassets.linux/14.2.1.301/harfbuzzsharp.nativeassets.linux.14.2.1.301.nupkg",
-        "sha512": "4ebd334c74fb20a2fd68a0d0d25756859c563a8fd635d27ea5524507b1693c392b85d527e778b7c2da38d8db0ad183ecc27425005aac44a091e27f621b597489",
+        "url": "https://api.nuget.org/v3-flatcontainer/harfbuzzsharp.nativeassets.linux/15.0.0.100/harfbuzzsharp.nativeassets.linux.15.0.0.100.nupkg",
+        "sha512": "b556e347d2628c4982c09194efdcf53eb4a58dfd1936504fe89193022fc08d6a2111eae15efca1d651f4b3cf1e133428e720f2b1ae5f690e2f74f8315a42e3d1",
         "dest": "nuget-sources",
-        "dest-filename": "harfbuzzsharp.nativeassets.linux.14.2.1.301.nupkg",
+        "dest-filename": "harfbuzzsharp.nativeassets.linux.15.0.0.100.nupkg",
         "only-arches": [
             "x86_64",
             "aarch64"
@@ -287,21 +298,10 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/harfbuzzsharp.nativeassets.linux/8.3.1.3/harfbuzzsharp.nativeassets.linux.8.3.1.3.nupkg",
-        "sha512": "c413a4244f1fcf0caddd8e039f7e96324cee45ec0970aae23fc324bf40a8808c5fcf9e2b386be5a920f95e37cc2ee03a68d3dd7092fb9091c155e52a729ac8d7",
+        "url": "https://api.nuget.org/v3-flatcontainer/harfbuzzsharp.nativeassets.macos/15.0.0.100/harfbuzzsharp.nativeassets.macos.15.0.0.100.nupkg",
+        "sha512": "36ab6377a39a10e22c2557ae5ba130e053c785dd0fa3b73451e5194ded2a485683dbee50a935c28826c0281d2d0550ca897b98a88da541bc362b57be90365e05",
         "dest": "nuget-sources",
-        "dest-filename": "harfbuzzsharp.nativeassets.linux.8.3.1.3.nupkg",
-        "only-arches": [
-            "x86_64",
-            "aarch64"
-        ]
-    },
-    {
-        "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/harfbuzzsharp.nativeassets.macos/14.2.1.301/harfbuzzsharp.nativeassets.macos.14.2.1.301.nupkg",
-        "sha512": "e3ac6da2736fd3db54f0de4b255d8734f32f36a2a8c505e2b31020081b5b61bb6b2d6648dbb4cf06a47deb5ea8f360f4e738a1e2e2b7c0bd409833d2e6a1df38",
-        "dest": "nuget-sources",
-        "dest-filename": "harfbuzzsharp.nativeassets.macos.14.2.1.301.nupkg",
+        "dest-filename": "harfbuzzsharp.nativeassets.macos.15.0.0.100.nupkg",
         "only-arches": [
             "x86_64",
             "aarch64"
@@ -331,10 +331,10 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/harfbuzzsharp.nativeassets.win32/14.2.1.301/harfbuzzsharp.nativeassets.win32.14.2.1.301.nupkg",
-        "sha512": "72aff7432948469b58c80b6a84a5bc2e29abd6a3bd0ac70deffee69b18377061ead98bd7ce68d4d28058c76142d2ade6014ceac38f1eae4c071d4cd7de51268f",
+        "url": "https://api.nuget.org/v3-flatcontainer/harfbuzzsharp.nativeassets.win32/15.0.0.100/harfbuzzsharp.nativeassets.win32.15.0.0.100.nupkg",
+        "sha512": "fd01c48eccf9c80377c74285e1b123438107c0fd29b337bfc0291125b2ba50923ce6f5beac9f65ddd3a82e888eb5f87f3a8a16c4a5a83c70b57233b71ee70fcd",
         "dest": "nuget-sources",
-        "dest-filename": "harfbuzzsharp.nativeassets.win32.14.2.1.301.nupkg",
+        "dest-filename": "harfbuzzsharp.nativeassets.win32.15.0.0.100.nupkg",
         "only-arches": [
             "x86_64",
             "aarch64"
@@ -364,10 +364,10 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/microcom.runtime/0.11.6/microcom.runtime.0.11.6.nupkg",
-        "sha512": "6357e26e35bdcc31a1adb458f1eba1273026e138865b7f7098ce0cdf29135c317f58afa0a8c015b64c5b6315ce02c496413bc178bfd726935d8d32af63f732c1",
+        "url": "https://api.nuget.org/v3-flatcontainer/microcom.runtime/0.11.7/microcom.runtime.0.11.7.nupkg",
+        "sha512": "9f257d7c1ba02074d9cbbee163f5bdaf8e400ea69c71067be9ea2b128cc6cd1e76655d298038b6219c3a0c9831b4f6fe14e3c704440f42f1b9c7b60acd5318d5",
         "dest": "nuget-sources",
-        "dest-filename": "microcom.runtime.0.11.6.nupkg",
+        "dest-filename": "microcom.runtime.0.11.7.nupkg",
         "only-arches": [
             "x86_64",
             "aarch64"
@@ -450,28 +450,6 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/microsoft.extensions.caching.abstractions/10.0.9/microsoft.extensions.caching.abstractions.10.0.9.nupkg",
-        "sha512": "6faf181648b3fcd8b7f2b592a338ec24e7bf0b57a702c5b97bd3b4e7756c3f129c4d33e03fc50bd6021ba7bc9fdccf01f06169561b7ca1f379823888cfb9f56b",
-        "dest": "nuget-sources",
-        "dest-filename": "microsoft.extensions.caching.abstractions.10.0.9.nupkg",
-        "only-arches": [
-            "x86_64",
-            "aarch64"
-        ]
-    },
-    {
-        "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/microsoft.extensions.caching.memory/10.0.9/microsoft.extensions.caching.memory.10.0.9.nupkg",
-        "sha512": "05232e863b299c1989db53772dbe91a3706845a3f7d2757b4525768e5525b6aa8cdb77af22297adc99f4bae385eb0190269a832875554eb49e7c20276f475fce",
-        "dest": "nuget-sources",
-        "dest-filename": "microsoft.extensions.caching.memory.10.0.9.nupkg",
-        "only-arches": [
-            "x86_64",
-            "aarch64"
-        ]
-    },
-    {
-        "type": "file",
         "url": "https://api.nuget.org/v3-flatcontainer/microsoft.extensions.configuration/10.0.9/microsoft.extensions.configuration.10.0.9.nupkg",
         "sha512": "251114128f628bca9cb00a7e6b4fb8ef2ad3935f16ebd64809acdb82127fe68b6ecad59f0b8f342ff48289b37121c2f154acb3f1165c5ff212c2740afc858f7b",
         "dest": "nuget-sources",
@@ -542,28 +520,6 @@
         "sha512": "9ebcbeb33cad3b38b22eb77dd226ebbec196b5aac09a3825cb4f3104bc7e6b9593bfe2c817952e8c07755a13a388a452eba20e19a2c30bfcffda6923b8d808eb",
         "dest": "nuget-sources",
         "dest-filename": "microsoft.extensions.logging.abstractions.10.0.9.nupkg",
-        "only-arches": [
-            "x86_64",
-            "aarch64"
-        ]
-    },
-    {
-        "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/microsoft.extensions.logging.debug/10.0.9/microsoft.extensions.logging.debug.10.0.9.nupkg",
-        "sha512": "4fad1fc398a14b9881de504ee1421b726263afc1f6f2b758bdb0f16a012c31664e8ae507d8d4fc4e12566e9f3baedbc05e3fd6536bb39a44675f1f3f5d50b76f",
-        "dest": "nuget-sources",
-        "dest-filename": "microsoft.extensions.logging.debug.10.0.9.nupkg",
-        "only-arches": [
-            "x86_64",
-            "aarch64"
-        ]
-    },
-    {
-        "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/microsoft.extensions.logging.tracesource/10.0.9/microsoft.extensions.logging.tracesource.10.0.9.nupkg",
-        "sha512": "37d14275d7fb298aca02605a3399b17555fdd6549baf3f4859644ad407c6f432e0858da842b66f9132adcdd52484e816768478a705f27d5d8022f6f0815004bd",
-        "dest": "nuget-sources",
-        "dest-filename": "microsoft.extensions.logging.tracesource.10.0.9.nupkg",
         "only-arches": [
             "x86_64",
             "aarch64"
@@ -741,10 +697,10 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/skiasharp/4.153.1/skiasharp.4.153.1.nupkg",
-        "sha512": "aaecdaa3157f83ee408b397039fe97cdd00b8b7720084cbaad0034e925b57decc0f8bae3d05285986e6feb98720ccdbaa83f9274beeed078d669d37d84e67014",
+        "url": "https://api.nuget.org/v3-flatcontainer/skiasharp/4.159.0/skiasharp.4.159.0.nupkg",
+        "sha512": "ee367a6dad468a9da4fce6fb0d404af021b271ef25992e707b864692d5118fd7db36c44ee265b129f6e09814f18988c1483c35dcc326c13d555c8d0dd26c2c9f",
         "dest": "nuget-sources",
-        "dest-filename": "skiasharp.4.153.1.nupkg",
+        "dest-filename": "skiasharp.4.159.0.nupkg",
         "only-arches": [
             "x86_64",
             "aarch64"
@@ -763,10 +719,10 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/skiasharp.nativeassets.linux/4.153.1/skiasharp.nativeassets.linux.4.153.1.nupkg",
-        "sha512": "9d93432988fda9571a9bce7b9dea8c577d834824834911f7865714b5946eb5ad3ab791ede16015c1a9a746c25cab29c078a645a5b3fab642fb7ac83c7dbf6177",
+        "url": "https://api.nuget.org/v3-flatcontainer/skiasharp.nativeassets.linux/4.159.0/skiasharp.nativeassets.linux.4.159.0.nupkg",
+        "sha512": "3a8f456d7b6508a194e98495c7db07b348eaaf7595bbab39039b5f096fe6839d5cafe003b7d260ffc6a15b808b12b06f3aa82153dfec8a13d9e20c679d0542c2",
         "dest": "nuget-sources",
-        "dest-filename": "skiasharp.nativeassets.linux.4.153.1.nupkg",
+        "dest-filename": "skiasharp.nativeassets.linux.4.159.0.nupkg",
         "only-arches": [
             "x86_64",
             "aarch64"
@@ -785,10 +741,10 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/skiasharp.nativeassets.macos/4.153.1/skiasharp.nativeassets.macos.4.153.1.nupkg",
-        "sha512": "c5e5c304559a4549218790ecbf3ae79b799b6364fc6137b9157b30e923276ec64196bf749f36311489d0296155fd98be1fffe0eeb21769f8a73e5bc783f40fb1",
+        "url": "https://api.nuget.org/v3-flatcontainer/skiasharp.nativeassets.macos/4.159.0/skiasharp.nativeassets.macos.4.159.0.nupkg",
+        "sha512": "ca4aa6898e114c42f9d48d02b5a494f6539c32d61018519693e0ff58001a0279efa333d2085ba6f06bdc25494be037c7e7995f44fc2039458d3c4e255ddbb572",
         "dest": "nuget-sources",
-        "dest-filename": "skiasharp.nativeassets.macos.4.153.1.nupkg",
+        "dest-filename": "skiasharp.nativeassets.macos.4.159.0.nupkg",
         "only-arches": [
             "x86_64",
             "aarch64"
@@ -818,10 +774,10 @@
     },
     {
         "type": "file",
-        "url": "https://api.nuget.org/v3-flatcontainer/skiasharp.nativeassets.win32/4.153.1/skiasharp.nativeassets.win32.4.153.1.nupkg",
-        "sha512": "fbe3bac52456654ec0e9e5cd432227eb43dcbfc5d5795a30a0faae5dd1be0b5b93e177134ed89e3d9327911d691ebc804b938aae42d16a2b6c582da2162fa1e0",
+        "url": "https://api.nuget.org/v3-flatcontainer/skiasharp.nativeassets.win32/4.159.0/skiasharp.nativeassets.win32.4.159.0.nupkg",
+        "sha512": "f1ee74ef37415fc0b9d8888efeb6177ea556b01699a6e78ff4873eb71f6216ec01cd975fb149f74b506f383199d7532d54957f030b2d11e28725141f91871a44",
         "dest": "nuget-sources",
-        "dest-filename": "skiasharp.nativeassets.win32.4.153.1.nupkg",
+        "dest-filename": "skiasharp.nativeassets.win32.4.159.0.nupkg",
         "only-arches": [
             "x86_64",
             "aarch64"
