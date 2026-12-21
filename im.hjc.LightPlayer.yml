@@ -25,6 +25,7 @@ finish-args:
   - --share=network
   - --talk-name=com.canonical.AppMenu.Registrar
   - --talk-name=org.freedesktop.ScreenSaver
+  - --talk-name=org.kde.StatusNotifierWatcher
   - --filesystem=xdg-music:ro
   - --filesystem=xdg-videos:ro
   - --filesystem=xdg-pictures:ro
@@ -70,8 +71,8 @@ modules:
       - install -Dm644 THIRDPARTY.txt /app/share/licenses/im.hjc.LightPlayer/THIRDPARTY.txt
     sources:
       - type: archive
-        url: https://github.com/hjc4869/LightPlayer/archive/refs/tags/v2.2.1.tar.gz
-        sha256: 2737a496d7010d6d1872d5abf45508ee51fbc1a7bb880ee3d36ee996492b0903
+        url: https://github.com/hjc4869/LightPlayer/archive/refs/tags/v2.2.4.tar.gz
+        sha256: 25a43cddc7be8f72fe6757d3b4641def7c8eed8956d3ee7c34863d890898d7f4
       - nuget-sources.json
       - type: file
         path: nuget.config
